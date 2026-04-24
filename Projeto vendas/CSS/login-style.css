@@ -1,0 +1,130 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #fdc232;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #323232;
+  color: white;
+  padding:10px 20px;
+  font-size: 50px;
+}
+
+.menu {
+ display: flex;
+  list-style: none;
+  gap: 50px;
+  text-align: center;
+  padding: 10px;
+  margin: auto;
+  font-size: 25px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+.menu li {
+  cursor: pointer;
+  position: relative;
+  list-style: none;
+  padding: 5px;
+  margin: 5px;
+  text-align: center;
+
+}
+
+.carrinho {
+  margin-left: auto;
+  cursor: pointer;
+  font-size: 35px;
+}
+
+.mensagem{
+  position: absolute;
+  left: 30px;
+  right: 1px;
+  background: white;
+  color: grey;
+  padding: 5px 10px;
+  font-size: 15px;
+  border-radius: 5px;
+  display: none;
+  white-space: nowrap;
+}
+
+.carrinho:hover .mensagem {
+  display: block;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    background:#fff;
+    padding: 10px
+    border 5px
+    
+}
+
+.mostrar-submenu:hover .submenu {
+  display: block;
+  background-color: white;
+}
+
+.login-cliente{
+
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Times New Roman', Times, serif
+    
+
+}
+
+.login-box{
+background: gray;
+padding: 30px;
+border-radius: 10px;
+border-color: black;
+width: 300px;
+box-shadow: 0 5px 20px rgba(0,0,0,0.8);
+text-align: center;
+}
+
+.login-box h2 {
+    margin-bottom: 20px;
+}
+
+.login-box input{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px;
+    border-radius: 5px;
+
+}
+
+.login-box button{
+    width: 100%;
+    margin: 10px;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+
+}
+
+.login-box button :hover{
+
+    background: #333;
+}
